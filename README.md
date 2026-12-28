@@ -1,6 +1,6 @@
 # Mathias Matejčík
 
-I design and build websites, booking systems and mobile apps for Slovak and Czech companies, from the first draft to launch.
+I design and build websites, booking systems and mobile apps, from the first draft to launch.
 
 ## Selected work
 
